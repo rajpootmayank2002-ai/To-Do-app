@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+
+body{
+    background-image: url("https://media.istockphoto.com/id/1410517900/photo/coffee-cup-and-notebook-with-to-do-list-on-rustic-wooden-desk-from-above-planning-and-design.jpg?s=1024x1024&w=is&k=20&c=YZZe-d8vPidkPOQG8j_lJbJ701jcxvhdctN3PvH2M2w=");
+}
